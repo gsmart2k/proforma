@@ -1,0 +1,16 @@
+# Hosting on Render. Practice money only: the NEAR key is deliberately not set here.
+services:
+  - type: web
+    name: proforma-pay
+    runtime: node
+    plan: free
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: NODE_ENV
+        value: production
+      - key: RECEIPT_KEY
+        generateValue: true

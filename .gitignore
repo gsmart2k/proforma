@@ -1,0 +1,9 @@
+.env
+.env.*
+node_modules/
+dist/
+near-check.txt
+*.log
+.DS_Store
+signing-check.txt
+push-log.txt
