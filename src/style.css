@@ -1,8 +1,10 @@
 :root {
   --ink: #14161f; --blue: #2b2f9e; --desk: #d5dbdf; --yellow: #ffe14d; --pink: #ffb3cb; --grey: #aab3b9; --red: #a3122a;
-  font-family: "Archivo Variable", "Arial Narrow", sans-serif; font-size: 16px; line-height: 1.4;
+  font-size: 16px; line-height: 1.4;
   color: var(--ink); background: var(--desk); -webkit-text-size-adjust: 100%;
 }
+/* On #root, not body: some browser extensions put their own font on body. */
+#root { font-family: "Archivo Variable", "Arial Narrow", sans-serif; }
 * { box-sizing: border-box; }
 body, h1, h2, p, ul, fieldset { margin: 0; padding: 0; border: 0; }
 ul { list-style: none; }
